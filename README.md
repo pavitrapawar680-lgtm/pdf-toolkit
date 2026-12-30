@@ -26,7 +26,8 @@ python main.py
 ```
 
 ## Screenshots
-Add a screenshot of the app here.
+<img width="511" height="419" alt="image" src="https://github.com/user-attachments/assets/002db2d6-1aaa-45e0-ac09-386bee4c8a18" />
+
 
 ## Limitations
 - Password-protected PDFs are not supported
